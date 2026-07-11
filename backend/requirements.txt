@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+google-generativeai
+python-multipart
+pdf2image
+Pillow
+langchain
+langchain-google-genai
+langgraph
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose[cryptography]
+pgvector
